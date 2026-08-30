@@ -6,7 +6,7 @@
 <title>نمونه پنل مدیر | مریم علوی</title>
 <meta name="description" content="نمونه نمایشی از گزارش روزانه‌ای که مدیر یا معاون اجرایی مدرسه می‌بیند — با داده کاملاً ساختگی.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23161E23'/%3E%3Cpath d='M16 41 L23 19 L32 33 L41 19 L48 41 L41.5 41 L32 27 L22.5 41 Z' fill='%23EDE7DC'/%3E%3Cpath d='M32 41 L27 31.5 L37 31.5 Z' fill='%23C6A76A'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style-vibrant.css">
 </head>
 <body>
 
@@ -59,7 +59,7 @@
   <section class="section section-tight">
     <div class="container">
 
-      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:32px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:28px;">
         <div style="display:flex; align-items:center; gap:12px;">
           <span class="tag">نمایش برای: مدیر / معاون اجرایی</span>
           <span class="small">مدرسه نمونه — بدون نام واقعی</span>
@@ -67,11 +67,103 @@
         <span class="small">به‌روزرسانی امروز، ساعت ۱۴:۰۰</span>
       </div>
 
+      <div class="summary-banner">
+        <span class="dot"></span>
+        <div>
+          <p>امروز اداره مدرسه طبق روال است. یک مورد نیازمند پیگیری امروز شماست.</p>
+          <span>خلاصه بر اساس حضور کادر، وضعیت کلاس‌ها و درخواست‌های باز والدین تولید شده — بدون داده مالی خانواده‌ها.</span>
+        </div>
+      </div>
+
       <div class="grid grid-4" style="margin-bottom:22px;">
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">حضور کادر</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0;">کامل</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">کلاس‌های بدون معلم</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0; color:var(--sage);">۰ مورد</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">درخواست‌های باز والدین</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0; color:var(--gold);">۴ مورد</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">رویدادهای امروز</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0;">۲ مورد</p></div>
+        <div class="kpi-card">
+          <span class="kpi-label">حضور کادر</span>
+          <span class="kpi-value">کامل</span>
+          <span class="kpi-trend up"><span class="arrow">↑</span> بدون غیبت</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">کلاس‌های بدون معلم</span>
+          <span class="kpi-value" style="color:var(--sage);">۰ مورد</span>
+          <span class="kpi-trend">همه جانشین‌ها تعیین‌شده</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">دانش‌آموزان با تأخیر</span>
+          <span class="kpi-value">۷ نفر</span>
+          <span class="kpi-trend down"><span class="arrow">↓</span> کمتر از دیروز</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">پیگیری‌های انضباطی باز</span>
+          <span class="kpi-value" style="color:var(--gold);">۲ مورد</span>
+          <span class="kpi-trend">یک مورد از دیروز</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">درخواست‌های باز والدین</span>
+          <span class="kpi-value" style="color:var(--gold);">۴ مورد</span>
+          <span class="kpi-trend">۲ مورد امروز ثبت شده</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">کارهای امروز کادر</span>
+          <span class="kpi-value">۹ مورد</span>
+          <span class="kpi-trend up"><span class="arrow">↑</span> ۶ مورد انجام‌شده</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">جلسات امروز</span>
+          <span class="kpi-value">۲ جلسه</span>
+          <span class="kpi-trend">یکی با یکی از اولیا</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">رویدادهای امروز</span>
+          <span class="kpi-value">۲ مورد</span>
+          <span class="kpi-trend">طبق تقویم هفته</span>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2 class="section-title" style="font-size:1.3rem; margin-bottom:6px;">موارد نیازمند پیگیری امروز</h2>
+        <p class="section-sub" style="font-size:.88rem; margin:0;">هیچ داده مالی یا نتیجه‌گیری درباره افراد در این فهرست نیست — فقط آنچه امروز نیاز به اقدام دارد.</p>
+      </div>
+
+      <div class="alert-list" style="margin-bottom:36px;">
+        <div class="alert-item important">
+          <span class="priority-dot"></span>
+          <div class="body">
+            <span class="level-label">مهم — درخواست والدین</span>
+            <h4>یک درخواست والدین پایه هفتم بیش از سه روز بدون پاسخ مانده</h4>
+            <p>موضوع در صف پیگیری ثبت شده اما هنوز پاسخ نهایی ارسال نشده.</p>
+            <p class="action"><strong>پیشنهاد:</strong> تماس یا پاسخ کتبی تا پایان امروز.</p>
+          </div>
+        </div>
+        <div class="alert-item watch">
+          <span class="priority-dot"></span>
+          <div class="body">
+            <span class="level-label">پیگیری — حضور و غیاب</span>
+            <h4>تأخیر صبحگاهی در پایه هفتم نسبت به هفته گذشته افزایش داشته</h4>
+            <p>الگو هنوز در سطح هشدار حیاتی نیست؛ برای دو هفته آینده قابل بررسی است.</p>
+            <p class="action"><strong>پیشنهاد:</strong> بررسی در جلسه هفتگی کادر اجرایی.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="report-card chart-card" style="margin-bottom:36px;">
+        <div class="report-card-head"><span class="title">تأخیر صبحگاهی دانش‌آموزان — هفت روز اخیر</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+        <div class="report-card-body">
+          <div class="chart-wrap">
+            <svg viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="نمودار روند تأخیر صبحگاهی دانش‌آموزان در هفت روز اخیر">
+              <line x1="20" y1="80" x2="280" y2="80" stroke="rgba(237,231,220,0.10)" stroke-width="1"/>
+              <polyline points="20,60 63,45 107,52 150,30 193,40 237,20 280,32" fill="none" stroke="#C6A76A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="280" cy="32" r="4.5" fill="#C6A76A"/>
+            </svg>
+          </div>
+          <div class="chart-legend">
+            <span>ش &nbsp; ی &nbsp; د &nbsp; س &nbsp; چ &nbsp; پ &nbsp; ج</span>
+            <span class="chart-today">امروز: ۷ نفر</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2 class="section-title" style="font-size:1.3rem; margin-bottom:6px;">اداره روزمره مدرسه</h2>
+        <p class="section-sub" style="font-size:.88rem; margin:0;">همان شاخص‌هایی که برای اجرای روزانه لازم است.</p>
       </div>
 
       <div class="grid grid-2">
@@ -84,6 +176,22 @@
           </div>
         </div>
         <div class="report-card">
+          <div class="report-card-head"><span class="title">حضور و غیاب دانش‌آموزان</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">تأخیر صبحگاهی امروز</span><span class="value warn">۷ نفر</span></div>
+            <div class="report-row"><span class="label">غیبت امروز</span><span class="value">۱۹ نفر</span></div>
+            <div class="report-row"><span class="label">نیازمند پیگیری کلاسی</span><span class="value warn">۱ نفر</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">پیگیری دانش‌آموزان و انضباط</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">پرونده‌های باز</span><span class="value warn">۲ مورد</span></div>
+            <div class="report-row"><span class="label">جلسه با خانواده این هفته</span><span class="value">۱ جلسه</span></div>
+            <div class="report-row"><span class="label">بسته‌شده این ماه</span><span class="value up">۵ مورد</span></div>
+          </div>
+        </div>
+        <div class="report-card">
           <div class="report-card-head"><span class="title">امور اجرایی</span><div class="dot-row"><span></span><span></span><span></span></div></div>
           <div class="report-card-body">
             <div class="report-row"><span class="label">سرویس مدرسه</span><span class="value up">بدون تأخیر</span></div>
@@ -93,7 +201,7 @@
         </div>
       </div>
 
-      <div class="callout" style="margin-top:24px;">
+      <div class="callout" style="margin-top:28px;">
         <h3>یادآوری از سیاست داده</h3>
         <p>این نقش داده مالی خانواده‌ها را نمی‌بیند — این اطلاعات فقط برای مؤسس و مسئول مالی نمایش داده می‌شود. کادر همان شاخص‌هایی را می‌بیند که از او هم گزارش می‌شود. <a href="data-policy.html" style="color:var(--gold);">مشاهده کامل سیاست داده ←</a></p>
       </div>

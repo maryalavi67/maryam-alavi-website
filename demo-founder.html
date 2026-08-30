@@ -6,7 +6,7 @@
 <title>نمونه پنل مؤسس | مریم علوی</title>
 <meta name="description" content="نمونه نمایشی از گزارش روزانه‌ای که مؤسس مدرسه می‌بیند — با داده کاملاً ساختگی.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23161E23'/%3E%3Cpath d='M16 41 L23 19 L32 33 L41 19 L48 41 L41.5 41 L32 27 L22.5 41 Z' fill='%23EDE7DC'/%3E%3Cpath d='M32 41 L27 31.5 L37 31.5 Z' fill='%23C6A76A'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style-vibrant.css">
 </head>
 <body>
 
@@ -59,7 +59,7 @@
   <section class="section section-tight">
     <div class="container">
 
-      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:32px;">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:28px;">
         <div style="display:flex; align-items:center; gap:12px;">
           <span class="tag">نمایش برای: مؤسس مدرسه</span>
           <span class="small">مدرسه نمونه — بدون نام واقعی</span>
@@ -67,14 +67,139 @@
         <span class="small">به‌روزرسانی امروز، ساعت ۱۴:۰۰</span>
       </div>
 
+      <div class="summary-banner">
+        <span class="dot"></span>
+        <div>
+          <p>امروز وضعیت کلی مدرسه پایدار است. دو مورد نیازمند پیگیری شماست.</p>
+          <span>خلاصه بر اساس داده حضور، مالی، آموزشی و ثبت‌نام امروز تولید شده — جزئیات هر بخش در ادامه همین صفحه.</span>
+        </div>
+      </div>
+
       <div class="grid grid-4" style="margin-bottom:22px;">
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">حضور دانش‌آموزان</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0;">٪۹۶</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">وصولی شهریه امروز</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0;">۴٫۲M ت</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">اقساط معوق</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0; color:var(--gold);">۱۱ قسط</p></div>
-        <div class="card"><h3 style="color:var(--pearl); font-size:.85rem;">ثبت‌نام‌های جدید</h3><p class="dark" style="font-size:1.6rem; font-weight:800; margin:0; color:var(--sage);">۲ نفر</p></div>
+        <div class="kpi-card">
+          <span class="kpi-label">تعداد دانش‌آموزان</span>
+          <span class="kpi-value">۴۸۶ نفر</span>
+          <span class="kpi-trend"><span class="arrow">•</span> بدون تغییر نسبت به دیروز</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">حضور امروز</span>
+          <span class="kpi-value">٪۹۶</span>
+          <span class="kpi-trend down"><span class="arrow">↓</span> ۱٫۸٪ نسبت به میانگین هفته</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">وصولی شهریه امروز</span>
+          <span class="kpi-value">۴٫۲M ت</span>
+          <span class="kpi-trend down"><span class="arrow">↓</span> ۱۸٪ نسبت به هفته گذشته</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">تراز روز</span>
+          <span class="kpi-value">مثبت</span>
+          <span class="kpi-trend up"><span class="arrow">↑</span> نسبت به دیروز بهتر</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">میانگین آزمون‌های امروز</span>
+          <span class="kpi-value">۱۶٫۸</span>
+          <span class="kpi-trend up"><span class="arrow">↑</span> ۴٫۲٪ نسبت به آزمون قبلی</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">اقساط معوق</span>
+          <span class="kpi-value" style="color:var(--gold);">۱۱ قسط</span>
+          <span class="kpi-trend">بیشترین سهم: پایه هشتم</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">ثبت‌نام‌های جدید</span>
+          <span class="kpi-value" style="color:var(--sage);">۲ نفر</span>
+          <span class="kpi-trend">۷ خانواده در جریان بررسی</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">موارد نیازمند اقدام</span>
+          <span class="kpi-value" style="color:var(--gold);">۳ مورد</span>
+          <span class="kpi-trend">جزئیات در هشدارها</span>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2 class="section-title" style="font-size:1.3rem; margin-bottom:6px;">موارد نیازمند توجه</h2>
+        <p class="section-sub" style="font-size:.88rem; margin:0;">سیستم گزارش می‌دهد؛ تصمیم با شماست — هیچ نتیجه‌گیری درباره افراد در این هشدارها وجود ندارد.</p>
+      </div>
+
+      <div class="alert-list" style="margin-bottom:36px;">
+        <div class="alert-item critical">
+          <span class="priority-dot"></span>
+          <div class="body">
+            <span class="level-label">حیاتی — امور مالی</span>
+            <h4>وصولی شهریه این هفته ۱۸٪ کمتر از هفته گذشته است</h4>
+            <p>بیشترین افت مربوط به پایه هشتم و ۱۱ قسط سررسیدشده است. داده نشان نمی‌دهد چرا خانواده‌ها دیرکرد داشته‌اند.</p>
+            <p class="action"><strong>پیشنهاد:</strong> ارسال پیامک یادآوری پیش از پایان هفته.</p>
+          </div>
+        </div>
+        <div class="alert-item important">
+          <span class="priority-dot"></span>
+          <div class="body">
+            <span class="level-label">مهم — امور آموزشی</span>
+            <h4>نمره سه دانش‌آموز طی سه آزمون اخیر بیش از ۱۰٪ کاهش داشته</h4>
+            <p>افت زودتر از حد معمول شناسایی شده؛ علت آن را داده مشخص نمی‌کند و باید در مدرسه بررسی شود.</p>
+            <p class="action"><strong>پیشنهاد:</strong> بررسی در جلسه هفتگی کادر آموزشی.</p>
+          </div>
+        </div>
+        <div class="alert-item watch">
+          <span class="priority-dot"></span>
+          <div class="body">
+            <span class="level-label">پیگیری — حضور و غیاب</span>
+            <h4>غیبت تکرارشونده یک دانش‌آموز پایه ششم در دو هفته اخیر ثبت شده</h4>
+            <p>الگوی غیبت نامنظم است؛ هنوز به سطح هشدار حیاتی نرسیده.</p>
+            <p class="action"><strong>پیشنهاد:</strong> تماس با خانواده برای اطلاع از وضعیت.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="report-card chart-card" style="margin-bottom:36px;">
+        <div class="report-card-head"><span class="title">روند حضور دانش‌آموزان — هفت روز اخیر</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+        <div class="report-card-body">
+          <div class="chart-wrap">
+            <svg viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="نمودار روند حضور دانش‌آموزان در هفت روز اخیر">
+              <line x1="20" y1="80" x2="280" y2="80" stroke="rgba(237,231,220,0.10)" stroke-width="1"/>
+              <polyline points="20,50 63,75 107,37.5 150,62.5 193,25 237,50 280,37.5" fill="none" stroke="#C6A76A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="280" cy="37.5" r="4.5" fill="#C6A76A"/>
+            </svg>
+          </div>
+          <div class="chart-legend">
+            <span>ش &nbsp; ی &nbsp; د &nbsp; س &nbsp; چ &nbsp; پ &nbsp; ج</span>
+            <span class="chart-today">امروز: ٪۹۶</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2 class="section-title" style="font-size:1.3rem; margin-bottom:6px;">تصویر کامل مدرسه — هشت حوزه</h2>
+        <p class="section-sub" style="font-size:.88rem; margin:0;">همان هشت حوزه‌ای که هر روز در گزارش مؤسس می‌آید.</p>
       </div>
 
       <div class="grid grid-2">
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">حضور و غیاب دانش‌آموزان</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">غیبت امروز</span><span class="value">۱۹ نفر</span></div>
+            <div class="report-row"><span class="label">تأخیر امروز</span><span class="value">۷ نفر</span></div>
+            <div class="report-row"><span class="label">غیبت تکرارشونده نیازمند پیگیری</span><span class="value warn">۱ نفر</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">حضور و غیاب کادر</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">کلاس‌های بدون معلم</span><span class="value up">۰ مورد</span></div>
+            <div class="report-row"><span class="label">تأخیر کادر امروز</span><span class="value">۱ نفر</span></div>
+            <div class="report-row"><span class="label">جانشین تعیین‌شده</span><span class="value up">٪۱۰۰</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">امور مالی</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">وصولی امروز</span><span class="value">۴٫۲M ت</span></div>
+            <div class="report-row"><span class="label">اقساط معوق</span><span class="value warn">۱۱ قسط</span></div>
+            <div class="report-row"><span class="label">تراز نسبت به ماه گذشته</span><span class="value up">بهتر</span></div>
+          </div>
+        </div>
         <div class="report-card">
           <div class="report-card-head"><span class="title">امور آموزشی</span><div class="dot-row"><span></span><span></span><span></span></div></div>
           <div class="report-card-body">
@@ -84,18 +209,42 @@
           </div>
         </div>
         <div class="report-card">
-          <div class="report-card-head"><span class="title">ثبت‌نام و والدین</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-head"><span class="title">مشاوره</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">جلسات این هفته</span><span class="value">۱۲ جلسه</span></div>
+            <div class="report-row"><span class="label">ارجاع‌های باز</span><span class="value warn">۳ مورد</span></div>
+            <div class="report-row"><span class="label">روند کلی</span><span class="value up">آماری، بدون نام</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">ثبت‌نام</span><div class="dot-row"><span></span><span></span><span></span></div></div>
           <div class="report-card-body">
             <div class="report-row"><span class="label">سرنخ‌های در جریان</span><span class="value">۷ خانواده</span></div>
+            <div class="report-row"><span class="label">ثبت‌نام‌های جدید</span><span class="value up">۲ نفر</span></div>
             <div class="report-row"><span class="label">انصراف این ماه</span><span class="value warn">۱ مورد</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">امور والدین</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">درخواست‌های باز</span><span class="value warn">۴ مورد</span></div>
             <div class="report-row"><span class="label">شکایت‌های باز</span><span class="value up">۰ مورد</span></div>
+            <div class="report-row"><span class="label">جلسات اولیا این هفته</span><span class="value">۳ جلسه</span></div>
+          </div>
+        </div>
+        <div class="report-card">
+          <div class="report-card-head"><span class="title">امور اجرایی</span><div class="dot-row"><span></span><span></span><span></span></div></div>
+          <div class="report-card-body">
+            <div class="report-row"><span class="label">سرویس مدرسه</span><span class="value up">بدون تأخیر</span></div>
+            <div class="report-row"><span class="label">درخواست تعمیرات باز</span><span class="value warn">۳ مورد</span></div>
+            <div class="report-row"><span class="label">رویدادهای امروز</span><span class="value">۲ مورد</span></div>
           </div>
         </div>
       </div>
 
-      <div class="callout" style="margin-top:24px;">
+      <div class="callout" style="margin-top:28px;">
         <h3>یادآوری از سیاست داده</h3>
-        <p>داده مالی خانواده‌ها فقط برای مؤسس و مسئول مالی نمایش داده می‌شود و هرگز کنار داده تحصیلی یا رفتاری همان دانش‌آموز قرار نمی‌گیرد. <a href="data-policy.html" style="color:var(--gold);">مشاهده کامل سیاست داده ←</a></p>
+        <p>داده مالی خانواده‌ها فقط برای مؤسس و مسئول مالی نمایش داده می‌شود و هرگز کنار داده تحصیلی یا رفتاری همان دانش‌آموز قرار نمی‌گیرد. هیچ تصمیم انضباطی یا تحصیلی صرفاً بر اساس این صفحه گرفته نمی‌شود. <a href="data-policy.html" style="color:var(--gold);">مشاهده کامل سیاست داده ←</a></p>
       </div>
 
     </div>

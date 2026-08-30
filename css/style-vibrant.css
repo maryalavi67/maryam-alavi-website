@@ -1,0 +1,107 @@
+/* ===========================================================
+   Maryam Alavi AI — VIBRANT preview variant
+   Clean light background + a distinctive blue → violet → pink
+   gradient accent (inspired by colorful modern AI-brand palettes),
+   instead of a single flat accent color.
+   =========================================================== */
+
+@import url('style.css');
+
+:root{
+  --charcoal:#FAF8F5;     /* page background: clean near-white */
+  --surface:#FFFFFF;
+  --surface-2:#F5F1FC;    /* faint violet tint */
+  --pearl:#1E1B2E;        /* headings/primary text: deep violet-ink */
+  --gold:#7C5CFF;         /* primary accent: vivid violet-blue (was gold) */
+  --sage:#E8478B;         /* secondary accent: vivid pink/magenta (was sage) */
+  --gray:#645F78;         /* secondary text: violet-gray */
+  --line: rgba(30,27,46,0.10);
+  --line-strong: rgba(124,92,255,0.45);
+  --shadow: 0 20px 50px rgba(30,27,46,0.12);
+  --gold-glow: rgba(124,92,255,0.35);
+  --sage-glow: rgba(232,71,139,0.28);
+  --header-bg: rgba(255,255,255,0.88);
+  --brand-gradient: linear-gradient(90deg, #4F8EF7 0%, #7C5CFF 50%, #E8478B 100%);
+}
+
+body::after{ opacity:.03; }
+body::before{
+  background:
+    radial-gradient(820px 560px at 94% -6%, rgba(124,92,255,0.16), transparent 60%),
+    radial-gradient(680px 520px at -6% 22%, rgba(232,71,139,0.13), transparent 60%),
+    radial-gradient(720px 460px at 50% 60%, rgba(79,142,247,0.10), transparent 60%),
+    radial-gradient(640px 420px at 60% 112%, rgba(23,179,163,0.11), transparent 60%);
+}
+.edu-characters{ position:relative; }
+.edu-characters::before{
+  content:''; position:absolute; inset:-30px -10% auto -10%; height:220px; z-index:-1;
+  background:radial-gradient(60% 100% at 30% 40%, rgba(124,92,255,0.14), transparent 70%),
+             radial-gradient(60% 100% at 75% 55%, rgba(232,71,139,0.14), transparent 70%);
+  filter:blur(6px);
+}
+
+/* Signature gradient on key brand touchpoints */
+.text-gradient,
+.hero h1 em{
+  background:var(--brand-gradient);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero-proof strong{
+  background:var(--brand-gradient);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.btn-gold{
+  background:var(--brand-gradient);
+  color:#fff;
+  box-shadow:0 8px 24px rgba(124,92,255,0.30);
+}
+.btn-gold:hover{ background:var(--brand-gradient); filter:brightness(1.06); box-shadow:0 10px 30px rgba(124,92,255,0.4); }
+.hero-tag::before{ background:var(--brand-gradient); box-shadow:0 0 10px 2px rgba(124,92,255,0.4); }
+.eyebrow::before{ background:var(--brand-gradient); }
+.report-card-foot::before{ color:#7C5CFF; }
+
+.report-row{ background:var(--surface-2); }
+.voice-line.bad{ color:#8A85A0; }
+
+/* ---- Cheerful pink header ---- */
+.site-header{ background:linear-gradient(90deg, #FF4FA0, #FF7BB5); backdrop-filter:none; -webkit-backdrop-filter:none; border-bottom:none; }
+.site-header .brand-word{ color:#fff; }
+.site-header .brand-word span{ color:#FFE066; }
+.site-header .nav-links a{ color:rgba(255,255,255,0.88); }
+.site-header .nav-links a:hover, .site-header .nav-links a.active{ color:#fff; }
+.site-header .nav-links a.active::after{ background:#FFE066; }
+.site-header .nav-cta{ border-color:rgba(255,255,255,0.65); color:#fff !important; }
+.site-header .nav-cta:hover{ background:rgba(255,255,255,0.16); }
+.site-header .nav-toggle{ color:#fff; border-color:rgba(255,255,255,0.5); }
+@media (max-width:860px){ .site-header .nav-links{ background:#FF5FA8; } }
+
+/* ---- Colorful cards: each item in a grid gets its own hue ---- */
+:root{
+  --c1:#4F8EF7; --c1-soft:rgba(79,142,247,0.14); --c1-glow:rgba(79,142,247,0.5);
+  --c2:#7C5CFF; --c2-soft:rgba(124,92,255,0.14); --c2-glow:rgba(124,92,255,0.5);
+  --c3:#E8478B; --c3-soft:rgba(232,71,139,0.14); --c3-glow:rgba(232,71,139,0.5);
+  --c4:#17B3A3; --c4-soft:rgba(23,179,163,0.14); --c4-glow:rgba(23,179,163,0.5);
+  --c5:#FF8A3D; --c5-soft:rgba(255,138,61,0.14); --c5-glow:rgba(255,138,61,0.5);
+  --c6:#FFC145; --c6-soft:rgba(255,193,69,0.16); --c6-glow:rgba(255,193,69,0.5);
+}
+.grid > .card, .grid > .kpi-card, .grid > .report-card{ border-top-width:4px; border-top-style:solid; }
+.grid > *:nth-child(6n+1){ border-top-color:var(--c1); }
+.grid > *:nth-child(6n+2){ border-top-color:var(--c2); }
+.grid > *:nth-child(6n+3){ border-top-color:var(--c3); }
+.grid > *:nth-child(6n+4){ border-top-color:var(--c4); }
+.grid > *:nth-child(6n+5){ border-top-color:var(--c5); }
+.grid > *:nth-child(6n){ border-top-color:var(--c6); }
+
+.grid > *:nth-child(6n+1) .card-icon{ color:var(--c1); background:radial-gradient(circle at 32% 26%, var(--c1-glow), var(--c1-soft) 72%); border-color:var(--c1-glow); }
+.grid > *:nth-child(6n+2) .card-icon{ color:var(--c2); background:radial-gradient(circle at 32% 26%, var(--c2-glow), var(--c2-soft) 72%); border-color:var(--c2-glow); }
+.grid > *:nth-child(6n+3) .card-icon{ color:var(--c3); background:radial-gradient(circle at 32% 26%, var(--c3-glow), var(--c3-soft) 72%); border-color:var(--c3-glow); }
+.grid > *:nth-child(6n+4) .card-icon{ color:var(--c4); background:radial-gradient(circle at 32% 26%, var(--c4-glow), var(--c4-soft) 72%); border-color:var(--c4-glow); }
+.grid > *:nth-child(6n+5) .card-icon{ color:var(--c5); background:radial-gradient(circle at 32% 26%, var(--c5-glow), var(--c5-soft) 72%); border-color:var(--c5-glow); }
+.grid > *:nth-child(6n) .card-icon{ color:var(--c6); background:radial-gradient(circle at 32% 26%, var(--c6-glow), var(--c6-soft) 72%); border-color:var(--c6-glow); }
+
+.grid > *:nth-child(6n+1) .report-card-head{ border-bottom-color:var(--c1-glow); }
+.grid > *:nth-child(6n+2) .report-card-head{ border-bottom-color:var(--c2-glow); }
+.grid > *:nth-child(6n+3) .report-card-head{ border-bottom-color:var(--c3-glow); }
+.grid > *:nth-child(6n+4) .report-card-head{ border-bottom-color:var(--c4-glow); }
+.grid > *:nth-child(6n+5) .report-card-head{ border-bottom-color:var(--c5-glow); }
+.grid > *:nth-child(6n) .report-card-head{ border-bottom-color:var(--c6-glow); }
