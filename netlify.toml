@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+
+# Forms are detected automatically from the static HTML at deploy time
+# (contact.html has data-netlify="true" on its <form>). No build step,
+# no functions, no environment variables required.

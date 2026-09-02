@@ -552,6 +552,7 @@ tbody tr:hover td{ background:rgba(237,231,220,0.02); }
   font-size:.85rem; color:var(--gray); display:flex; gap:12px; align-items:flex-start;
 }
 .notice strong{ color:var(--gold); }
+.notice-error{ border-color:#C65656; border-style:solid; color:#C65656; }
 
 /* util */
 .text-center{ text-align:center; margin:0 auto; }

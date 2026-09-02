@@ -53,7 +53,11 @@
     <div class="container">
       <div class="grid grid-2" style="align-items:start; gap:48px;">
 
-        <form id="contact-form">
+        <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="small" style="display:none;">
+            <label>لطفاً این فیلد را خالی بگذارید: <input name="bot-field"></label>
+          </p>
           <div class="form-grid">
             <div class="field">
               <label for="name">نام و نام‌خانوادگی</label>
@@ -79,7 +83,9 @@
           <div style="margin-top:22px;">
             <button type="submit" class="btn btn-gold">ارسال درخواست <span class="btn-arrow">←</span></button>
           </div>
-          <p class="small" style="margin-top:14px;">با ارسال این فرم، ایمیل پیش‌نویس‌شده روی سیستم شما باز می‌شود تا خودتان آن را ارسال کنید — چیزی به‌صورت خودکار برای کسی فرستاده نمی‌شود.</p>
+          <p id="form-note" class="small" style="margin-top:14px;">پیام شما مستقیم برای من ارسال می‌شود. اگر ارسال با خطا مواجه شد، به‌جایش ایمیل پیش‌نویس‌شده روی سیستم شما باز می‌شود تا خودتان بفرستید.</p>
+          <div id="form-success" class="notice" hidden style="margin-top:14px;">پیام شما با موفقیت ارسال شد — معمولاً ظرف یکی دو روز کاری پاسخ می‌دهم.</div>
+          <div id="form-error" class="notice notice-error" hidden style="margin-top:14px;">ارسال با خطا مواجه شد. در حال باز کردن ایمیل پیش‌نویس‌شده…</div>
         </form>
 
         <div>
@@ -144,26 +150,62 @@
 
 <script src="js/main.js"></script>
 <script>
-document.getElementById('contact-form').addEventListener('submit', function(e){
-  e.preventDefault();
-  var name = document.getElementById('name').value;
-  var school = document.getElementById('school').value;
-  var email = document.getElementById('email').value;
-  var phone = document.getElementById('phone').value;
-  var message = document.getElementById('message').value;
+(function () {
+  var form = document.getElementById('contact-form');
+  var note = document.getElementById('form-note');
+  var successBox = document.getElementById('form-success');
+  var errorBox = document.getElementById('form-error');
 
-  var subject = encodeURIComponent('درخواست جلسه' + (school ? ' — ' + school : ''));
-  var bodyLines = [
-    'نام: ' + name,
-    'مدرسه: ' + school,
-    'ایمیل: ' + email,
-    'تلفن: ' + phone,
-    '',
-    message
-  ];
-  var body = encodeURIComponent(bodyLines.join('\n'));
-  window.location.href = 'mailto:maryam.alavi13671988@gmail.com?subject=' + subject + '&body=' + body;
-});
+  function encode(data) {
+    return Object.keys(data)
+      .map(function (key) { return encodeURIComponent(key) + '=' + encodeURIComponent(data[key]); })
+      .join('&');
+  }
+
+  function mailtoFallback(fields) {
+    var subject = encodeURIComponent('درخواست جلسه' + (fields.school ? ' — ' + fields.school : ''));
+    var bodyLines = [
+      'نام: ' + fields.name,
+      'مدرسه: ' + fields.school,
+      'ایمیل: ' + fields.email,
+      'تلفن: ' + fields.phone,
+      '',
+      fields.message
+    ];
+    var body = encodeURIComponent(bodyLines.join('\n'));
+    window.location.href = 'mailto:maryam.alavi13671988@gmail.com?subject=' + subject + '&body=' + body;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var fields = {
+      'form-name': 'contact',
+      name: document.getElementById('name').value,
+      school: document.getElementById('school').value,
+      email: document.getElementById('email').value,
+      phone: document.getElementById('phone').value,
+      message: document.getElementById('message').value
+    };
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: encode(fields)
+    })
+      .then(function (res) {
+        if (!res.ok) { throw new Error('bad status'); }
+        note.hidden = true;
+        errorBox.hidden = true;
+        successBox.hidden = false;
+        form.reset();
+      })
+      .catch(function () {
+        errorBox.hidden = false;
+        mailtoFallback(fields);
+      });
+  });
+})();
 </script>
 </body>
 </html>
